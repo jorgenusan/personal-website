@@ -1,11 +1,96 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Timeline from '../components/Timeline.astro';
+import Projects from '../components/Projects.astro';
+import Contact from '../components/Contact.astro';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+const timelineData = [
+	{
+		id: "waizard",
+		title: "Senior Product Engineer & AI Engineer",
+		company: "Waizard",
+		companyUrl: "https://www.waizard.io/",
+		period: "2024 - Present",
+		description: "Leading AI product development in an enterprise-focused company that orchestrates and governs AI workforce solutions. Building agentic AI systems and control platforms for enterprise clients.",
+		technologies: ["AI Product Development", "Agentic AI", "Enterprise AI", "Product Strategy"],
+		current: true
+	},
+	{
+		id: "antexia",
+		title: "Machine Learning Developer",
+		company: "Antexia Technologies S.L. (Indra Group)",
+		companyUrl: "https://www.indracompany.com/",
+		period: "Oct 2023 - 2024",
+		description: "Led the Visual Analytics (VA) area as a researcher in computer vision, developing advanced imaging algorithms and video stream processing pipelines for real-time applications.",
+		technologies: ["Computer Vision", "Video Processing", "Python", "Machine Learning", "Visual Analytics"]
+	},
+	{
+		id: "gradiant",
+		title: "Machine Learning Researcher",
+		company: "Gradiant",
+		companyUrl: "https://gradiant.org/",
+		period: "Sep 2021 - Oct 2023",
+		description: "Focused on computer vision algorithms, developing detection, classification, and segmentation models. Created applications and APIs for model management and coordinated AI model training and deployment infrastructure.",
+		technologies: ["Deep Learning", "Computer Vision", "Model Deployment", "APIs", "MLOps"]
+	},
+	{
+		id: "coremain",
+		title: "Full Stack Developer",
+		company: "Coremain",
+		companyUrl: "https://www.coremain.com/",
+		period: "Apr 2021 - Sep 2021",
+		description: "Developed web applications using Angular and TypeScript. Created .NET APIs for data management and process automation, building scalable enterprise solutions.",
+		technologies: ["Angular", "TypeScript", ".NET", "Web Development", "APIs"]
+	}
+];
+
+const projectsData = [
+	{
+		id: "project-1",
+		title: "AI Project 1",
+		description: "Description of your first AI project. This will showcase your machine learning and computer vision expertise.",
+		technologies: ["Python", "TensorFlow", "Computer Vision", "Deep Learning"],
+		githubUrl: "#", // Add your GitHub URL here
+		liveUrl: "#", // Add live demo URL here
+		featured: true
+	},
+	{
+		id: "project-2", 
+		title: "AI Project 2",
+		description: "Description of your second project focusing on innovative AI applications and real-world problem solving.",
+		technologies: ["PyTorch", "MLOps", "API Development", "Cloud Computing"],
+		githubUrl: "#", // Add your GitHub URL here
+		liveUrl: "#" // Add live demo URL here
+	},
+	{
+		id: "project-3",
+		title: "AI Project 3", 
+		description: "Description of your third project demonstrating advanced AI engineering capabilities and product development.",
+		technologies: ["Machine Learning", "Product Development", "Agentic AI", "Enterprise Solutions"],
+		githubUrl: "#", // Add your GitHub URL here
+		liveUrl: "#" // Add live demo URL here
+	}
+];
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Jorge Núñez Santiago - AI Engineer">
+	<Hero 
+		name="Jorge Núñez Santiago"
+		title="Senior Product Engineer & AI Engineer at Waizard"
+		description="Passionate about AI, computer vision, and building innovative products that solve real-world problems. Specialized in machine learning algorithms, video processing, and AI infrastructure."
+		photoUrl="/foto_perfil.jpg"
+		email="jorge.nusan@gmail.com"
+	/>
+	
+	<Timeline items={timelineData} />
+	
+	<Projects projects={projectsData} />
+	
+	<Contact 
+		email="jorge.nusan@gmail.com"
+		cvUrl="/Jorge_Núñez_Santiago_CV.pdf"
+		githubUrl="https://github.com/jorgenusan"
+		linkedinUrl="https://linkedin.com/in/jorgenusan"
+	/>
 </Layout>
