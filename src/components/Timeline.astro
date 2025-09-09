@@ -4,6 +4,7 @@ export interface TimelineItem {
   title: string;
   company: string;
   companyUrl?: string;
+  companyLogo?: string;
   period: string;
   description: string;
   technologies?: string[];
@@ -34,24 +35,27 @@ const { items } = Astro.props;
 
       {items.map((item, index) => (
         <div class={`relative flex items-center mb-12 ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}>
-          <!-- Timeline dot -->
-          <div class="absolute left-8 md:left-1/2 md:transform md:-translate-x-1/2 w-4 h-4 rounded-full border-4 border-white shadow-md z-10" 
-               class:list={[item.current ? 'bg-blue-500' : 'bg-gray-400']}>
+          <!-- Timeline dot with logo -->
+          <div class="absolute left-8 md:left-1/2 md:transform md:-translate-x-1/2 w-24 h-24 rounded-full border-4 border-white shadow-lg z-10 bg-white flex items-center justify-center">
+            {item.companyLogo ? (
+              <img 
+                src={item.companyLogo} 
+                alt={`${item.company} logo`}
+                class="w-16 h-16 object-contain max-w-none"
+              />
+            ) : (
+              <div class={`w-4 h-4 rounded-full ${item.current ? 'bg-blue-500' : 'bg-gray-400'}`}></div>
+            )}
           </div>
 
           <!-- Content card -->
           <div class={`ml-16 md:ml-0 md:w-5/12 ${index % 2 === 0 ? 'md:pr-8' : 'md:pl-8'}`}>
-            <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-lg hover:border-gray-200 transition-all duration-300">
               <!-- Period badge -->
               <div class="flex items-center justify-between mb-3">
                 <span class="text-sm font-medium text-gray-500 bg-gray-100 px-3 py-1 rounded-full">
                   {item.period}
                 </span>
-                {item.current && (
-                  <span class="text-sm font-medium text-blue-600 bg-blue-100 px-3 py-1 rounded-full">
-                    Current
-                  </span>
-                )}
               </div>
 
               <!-- Job title and company -->
