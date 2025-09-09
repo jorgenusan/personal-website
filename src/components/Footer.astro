@@ -1,0 +1,21 @@
+---
+export interface Props {
+  name?: string;
+  year?: number;
+}
+
+const { name = "Jorge Núñez Santiago", year = new Date().getFullYear() } = Astro.props;
+---
+
+<footer class="py-8 px-6 bg-gray-50 border-t border-gray-100">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center">
+      <p class="text-sm text-gray-600 mb-2">
+        © {year} {name}. Built with passion and precision.
+      </p>
+      <p class="text-xs text-gray-500">
+        Crafted with <span class="text-blue-600">Astro</span> & <span class="text-blue-600">Tailwind CSS</span>
+      </p>
+    </div>
+  </div>
+</footer>
