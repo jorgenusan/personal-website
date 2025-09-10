@@ -26,3 +26,6 @@ pnpm-debug.log*
 # Claude
 CLAUDE.md
 .claude/
+
+# IDE
+.vscode/
