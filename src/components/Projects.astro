@@ -2,16 +2,7 @@
 import SectionHeader from './SectionHeader.astro';
 import GitHubButton from './GitHubButton.astro';
 import TechTag from './TechTag.astro';
-
-export interface Project {
-  id: string;
-  title: string;
-  description: string;
-  technologies: string[];
-  githubUrl?: string;
-  imageUrl?: string;
-  featured?: boolean;
-}
+import type { Project } from '../types';
 
 export interface Props {
   projects: Project[];

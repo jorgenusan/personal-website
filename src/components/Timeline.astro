@@ -1,18 +1,7 @@
 ---
 import SectionHeader from './SectionHeader.astro';
 import TechTag from './TechTag.astro';
-
-export interface TimelineItem {
-  id: string;
-  title: string;
-  company: string;
-  companyUrl?: string;
-  companyLogo?: string;
-  period: string;
-  description: string;
-  technologies?: string[];
-  current?: boolean;
-}
+import type { TimelineItem } from '../types';
 
 export interface Props {
   items: TimelineItem[];

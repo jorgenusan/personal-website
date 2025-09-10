@@ -1,9 +1,7 @@
 ---
-export interface Props {
-  email: string;
-  githubUrl: string;
-  linkedinUrl: string;
-}
+import type { ContactInfo } from '../types';
+
+export interface Props extends ContactInfo {}
 
 const { email, githubUrl, linkedinUrl } = Astro.props;
 ---

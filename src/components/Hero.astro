@@ -1,14 +1,12 @@
 ---
 import ContactLinks from './ContactLinks.astro';
+import type { ContactInfo } from '../types';
 
-export interface Props {
+export interface Props extends ContactInfo {
   name: string;
   title: string;
   description: string;
   photoUrl: string;
-  email: string;
-  githubUrl: string;
-  linkedinUrl: string;
 }
 
 const { 
