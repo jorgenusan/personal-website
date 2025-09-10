@@ -8,7 +8,7 @@ export const timelineData: TimelineItem[] = [
 		companyUrl: "https://www.waizard.io/",
 		companyLogo: "/companies/waizard.svg",
 		period: "Sep 2024 - Present",
-		description: "Leading AI product development in an enterprise-focused company that orchestrates and governs AI workforce solutions. Building agentic AI systems and control platforms for enterprise clients.",
+		description: "Development and implementation of AI and cloud technology products for start-ups and established companies. Specialised in LLMs and AI applications, as well as scalable cloud infrastructures.",
 		technologies: ["AI Product Development", "Agentic AI", "LLM", "Docker", "k8s", "MLOps", "GCloud", "AWS"],
 		current: true
 	},
