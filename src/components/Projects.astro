@@ -27,7 +27,13 @@ const { projects } = Astro.props;
       description="Personal projects showcasing AI, machine learning, and software development"
     />
 
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+    <div class={`grid grid-cols-1 gap-8 ${
+      projects.length === 1 
+        ? 'max-w-md mx-auto' 
+        : projects.length === 2 
+          ? 'md:grid-cols-2 max-w-4xl mx-auto' 
+          : 'md:grid-cols-2 lg:grid-cols-3'
+    }`}>
       {projects.map((project) => (
         <div class="bg-white/80 backdrop-blur-sm border border-gray-200/50 rounded-2xl shadow-md hover:shadow-lg hover:border-gray-300/70 hover:bg-white/95 hover:-translate-y-0.5 hover:scale-[1.01] transition-all duration-300 overflow-hidden group flex flex-col h-full">
           <!-- Project Image/Placeholder -->
@@ -69,11 +75,17 @@ const { projects } = Astro.props;
               {project.description}
             </p>
 
-            <!-- Technologies -->
-            <div class="flex flex-wrap gap-1.5 mb-8">
-              {project.technologies.map(tech => (
-                <TechTag tech={tech} />
-              ))}
+            <!-- Technologies with blue accent -->
+            <div class="mb-8">
+              <div class="flex items-center gap-2 mb-3">
+                <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
+                <span class="text-sm font-medium text-gray-700">Topics</span>
+              </div>
+              <div class="flex flex-wrap gap-1.5">
+                {project.technologies.map(tech => (
+                  <TechTag tech={tech} />
+                ))}
+              </div>
             </div>
 
             <!-- Action Button -->

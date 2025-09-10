@@ -10,39 +10,61 @@ const { cvUrl } = Astro.props;
 ---
 
 <section class="py-20 px-6 bg-white">
-  <div class="max-w-4xl mx-auto text-center">
+  <div class="max-w-4xl mx-auto">
     <SectionHeader 
       title="Resume"
       description="Want to know more about my professional background and experience?"
-      className="mb-12"
+      className="mb-16"
     />
 
-    <!-- Resume Card -->
-    <div class="max-w-md mx-auto">
-      <div class="bg-gray-50/80 backdrop-blur-sm rounded-2xl p-8 border border-gray-200/50 shadow-md hover:shadow-lg hover:bg-gray-50/90 hover:-translate-y-0.5 hover:scale-[1.01] transition-all duration-300">
-        <div class="text-center">
-          <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm">
-            <svg class="w-8 h-8 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+    <!-- Enhanced Resume Card -->
+    <div class="max-w-2xl mx-auto">
+      <div class="bg-white/90 backdrop-blur-sm rounded-2xl p-10 border border-gray-200/40 shadow-md hover:shadow-lg hover:border-gray-300/60 hover:bg-white hover:-translate-y-0.5 hover:scale-[1.01] transition-all duration-300 group">
+        
+        <!-- Header Section -->
+        <div class="text-center mb-8">
+          <div class="w-20 h-20 bg-gray-50 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-sm group-hover:shadow-md transition-shadow duration-300">
+            <svg class="w-10 h-10 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
             </svg>
           </div>
-          <h3 class="text-xl font-semibold text-gray-900 mb-2">Professional Resume</h3>
-          <p class="text-gray-600 mb-6 text-sm">
-            Complete overview of my experience, skills, and achievements
+          <h3 class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-gray-800 transition-colors duration-300">Professional Resume</h3>
+          <p class="text-gray-600 text-base leading-relaxed">
+            Comprehensive overview of my AI engineering journey, technical expertise, and professional achievements across computer vision and machine learning projects.
           </p>
-          <div class="flex gap-3">
-            <ResumeButton 
-              href={cvUrl}
-              text="View Resume"
-              icon="view"
-            />
-            <ResumeButton 
-              href={cvUrl}
-              text="Download PDF"
-              icon="download"
-              download={true}
-            />
+        </div>
+
+        <!-- Features Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+          <div class="text-center md:text-left">
+            <div class="flex items-center justify-center md:justify-start gap-2 mb-2">
+              <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
+              <span class="text-sm font-medium text-gray-700">Experience</span>
+            </div>
+            <p class="text-base text-gray-600">4+ years in AI & ML development</p>
           </div>
+          <div class="text-center md:text-left">
+            <div class="flex items-center justify-center md:justify-start gap-2 mb-2">
+              <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
+              <span class="text-sm font-medium text-gray-700">Expertise</span>
+            </div>
+            <p class="text-base text-gray-600">Computer Vision, LLMs, MLOps</p>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex gap-4 justify-center">
+          <ResumeButton 
+            href={cvUrl}
+            text="View Resume"
+            icon="view"
+          />
+          <ResumeButton 
+            href={cvUrl}
+            text="Download PDF"
+            icon="download"
+            download={true}
+          />
         </div>
       </div>
     </div>
