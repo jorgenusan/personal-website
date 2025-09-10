@@ -6,7 +6,7 @@ export const PERSONAL_INFO = {
   githubUrl: "https://github.com/jorgenusan",
   linkedinUrl: "https://linkedin.com/in/jorgenusan",
   photoUrl: "/foto_perfil.jpg",
-  cvUrl: "/Jorge_Núñez_Santiago_CV.pdf"
+  cvUrl: "/jorge_nunez_santiago_cv.pdf"
 } as const;
 
 export const CONTENT_STRINGS = {
