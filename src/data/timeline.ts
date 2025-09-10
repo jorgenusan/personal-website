@@ -19,7 +19,7 @@ export const timelineData: TimelineItem[] = [
 		companyUrl: "https://www.indracompany.com/",
 		companyLogo: "/companies/logo.png",
 		period: "Oct 2023 - Sep 2024",
-		description: "Head of Visual Analysis (VA). Developing the product and advanced image algorithms and video sequence processing for real-time applications.",
+		description: "Head of Visual Analysis (VA). Product development and advanced image and video processing algorithms for real-time drone detection.",
 		technologies: ["Computer Vision", "Video Processing", "Machine Learning", "Pytorch", "Docker", "MLOps"]
 	},
 	{
@@ -29,7 +29,7 @@ export const timelineData: TimelineItem[] = [
 		companyUrl: "https://gradiant.org/",
 		companyLogo: "/companies/Gradiant_logo.png",
 		period: "Sep 2021 - Oct 2023",
-		description: "Focused on computer vision algorithms, developing detection, classification, and segmentation models. Creation of applications and APIs for model management and coordination of infrastructure and templates for generating and deploying AI models.",
+		description: "Focused on computer vision algorithms, development of detection, classification and segmentation models. Creation of backend and API for model management. Coordination of infrastructure and internal templates for generating and deploying AI models.",
 		technologies: ["Deep Learning", "Computer Vision", "Pytorch", "APIs", "Docker", "MLOps"]
 	},
 	{
