@@ -9,12 +9,12 @@ export interface Props extends ContactInfo {}
 const { email, githubUrl, linkedinUrl } = Astro.props;
 ---
 
-<section class="py-20 px-6 bg-white">
+<section class="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-white">
   <div class="max-w-4xl mx-auto text-center">
     <SectionHeader 
       title={CONTENT_STRINGS.contactTitle}
       description={CONTENT_STRINGS.contactDescription}
-      className="mb-16"
+      className="mb-12 sm:mb-16"
     />
 
     <!-- Contact Links -->
