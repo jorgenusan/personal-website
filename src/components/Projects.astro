@@ -3,6 +3,7 @@ import SectionHeader from './SectionHeader.astro';
 import GitHubButton from './GitHubButton.astro';
 import TechTag from './TechTag.astro';
 import type { Project } from '../types';
+import { CONTENT_STRINGS } from '../constants/personal-info';
 
 export interface Props {
   projects: Project[];
@@ -15,7 +16,7 @@ const { projects } = Astro.props;
   <div class="max-w-6xl mx-auto">
     <SectionHeader 
       title="Featured Projects"
-      description="Personal projects showcasing AI, machine learning, and software development"
+      description={CONTENT_STRINGS.projectsDescription}
     />
 
     <div class={`grid grid-cols-1 gap-8 ${

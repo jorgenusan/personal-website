@@ -2,6 +2,7 @@
 import ContactLinks from './ContactLinks.astro';
 import SectionHeader from './SectionHeader.astro';
 import type { ContactInfo } from '../types';
+import { CONTENT_STRINGS } from '../constants/personal-info';
 
 export interface Props extends ContactInfo {}
 
@@ -11,8 +12,8 @@ const { email, githubUrl, linkedinUrl } = Astro.props;
 <section class="py-20 px-6 bg-white">
   <div class="max-w-4xl mx-auto text-center">
     <SectionHeader 
-      title="Let's Connect"
-      description="Ready to collaborate? I'd love to hear from you and discuss new opportunities."
+      title={CONTENT_STRINGS.contactTitle}
+      description={CONTENT_STRINGS.contactDescription}
       className="mb-16"
     />
 

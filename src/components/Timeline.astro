@@ -2,6 +2,7 @@
 import SectionHeader from './SectionHeader.astro';
 import TechTag from './TechTag.astro';
 import type { TimelineItem } from '../types';
+import { CONTENT_STRINGS } from '../constants/personal-info';
 
 export interface Props {
   items: TimelineItem[];
@@ -14,7 +15,7 @@ const { items } = Astro.props;
   <div class="max-w-4xl mx-auto">
     <SectionHeader 
       title="Professional Journey"
-      description="My path through AI, machine learning, and computer vision"
+      description={CONTENT_STRINGS.timelineDescription}
     />
 
     <div class="relative">

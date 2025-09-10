@@ -1,6 +1,7 @@
 ---
 import SectionHeader from './SectionHeader.astro';
 import ResumeButton from './ResumeButton.astro';
+import { CONTENT_STRINGS } from '../constants/personal-info';
 
 export interface Props {
   cvUrl: string;
@@ -13,7 +14,7 @@ const { cvUrl } = Astro.props;
   <div class="max-w-4xl mx-auto">
     <SectionHeader 
       title="Resume"
-      description="Want to know more about my professional background and experience?"
+      description={CONTENT_STRINGS.resumeSectionDescription}
       className="mb-16"
     />
 
@@ -30,7 +31,7 @@ const { cvUrl } = Astro.props;
           </div>
           <h3 class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-gray-800 transition-colors duration-300">Professional Resume</h3>
           <p class="text-gray-600 text-base leading-relaxed">
-            Comprehensive overview of my AI engineering journey, technical expertise, and professional achievements across computer vision and machine learning projects.
+            {CONTENT_STRINGS.resumeDescription}
           </p>
         </div>
 
@@ -41,14 +42,14 @@ const { cvUrl } = Astro.props;
               <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
               <span class="text-sm font-medium text-gray-700">Experience</span>
             </div>
-            <p class="text-base text-gray-600">4+ years in AI & ML development</p>
+            <p class="text-base text-gray-600">{CONTENT_STRINGS.experience}</p>
           </div>
           <div class="text-center md:text-left">
             <div class="flex items-center justify-center md:justify-start gap-2 mb-2">
               <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
               <span class="text-sm font-medium text-gray-700">Expertise</span>
             </div>
-            <p class="text-base text-gray-600">Computer Vision, LLMs, MLOps</p>
+            <p class="text-base text-gray-600">{CONTENT_STRINGS.expertise}</p>
           </div>
         </div>
 
