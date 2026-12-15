@@ -14,12 +14,12 @@ export const PERSONAL_INFO = {
 
 export const PERSONAL_TEXT: Record<Lang, { title: string; description: string }> = {
   en: {
-    title: "Senior Product Engineer & AI Engineer at Waizard",
-    description: "Hi! I'm Jorge, an AI engineer based in Vigo, Spain.\n\nFor 5+ years I've been taking machine learning and LLM systems to production: LLM chatbots and RAG, AI classification pipelines, real-time computer vision and the cloud backends behind them. I like owning projects end to end, from technical decisions to product conversations.\n\nThis year my focus is agentic AI: designing, building and deploying AI agents and LLM-powered systems that run reliably in production."
+    title: "Senior AI Engineer",
+    description: "Hi! I'm Jorge, an AI engineer based in Vigo, Spain.\n\nI've been taking AI to production since 2021: first real-time computer vision, now LLMs and agents. I take care of everything it needs to work: the model, the backend, the infrastructure and the product.\n\nThis year my focus is agentic AI: AI agents and LLM-powered systems that run reliably in production."
   },
   es: {
-    title: "Senior Product Engineer & AI Engineer en Waizard",
-    description: "¡Hola! Soy Jorge, ingeniero de IA en Vigo.\n\nLlevo más de 5 años llevando a producción sistemas de machine learning y LLMs: chatbots y RAG, pipelines de clasificación con IA, visión por computador en tiempo real y los backends cloud que los sostienen. Me gusta llevar los proyectos de principio a fin, desde las decisiones técnicas hasta las conversaciones de producto.\n\nEste año mi foco es la IA agéntica: diseñar, construir y desplegar agentes de IA y sistemas basados en LLMs que funcionen de forma fiable en producción."
+    title: "Senior AI Engineer",
+    description: "¡Hola! Soy Jorge, ingeniero de IA en Vigo.\n\nLlevo IA a producción desde 2021: primero visión por computador en tiempo real, ahora LLMs y agentes. Me ocupo de todo lo que necesita para funcionar: el modelo, el backend, la infraestructura y el producto.\n\nEste año mi foco es la IA agéntica: agentes de IA y sistemas basados en LLMs que funcionen de forma fiable en producción."
   }
 };
 
@@ -27,7 +27,7 @@ export const CONTENT_STRINGS = {
   en: {
     // SEO and meta
     pageTitle: "Jorge Núñez Santiago - AI Engineer | LLMs, RAG & Agentic AI",
-    metaDescription: "Jorge Núñez Santiago - Senior Product Engineer & AI Engineer. LLMs, RAG, agentic AI, computer vision and production AI systems.",
+    metaDescription: "Jorge Núñez Santiago - Senior AI Engineer taking AI to production since 2021: LLMs, agents, RAG and real-time computer vision, end to end.",
     keywords: "AI Engineer, LLM Engineer, Agentic AI, AI Agents, RAG, LangChain, Machine Learning, Computer Vision, MLOps, Python, Jorge Núñez Santiago",
 
     // Section descriptions
@@ -46,7 +46,7 @@ export const CONTENT_STRINGS = {
   },
   es: {
     pageTitle: "Jorge Núñez Santiago - Ingeniero de IA | LLMs, RAG e IA agéntica",
-    metaDescription: "Jorge Núñez Santiago - Senior Product Engineer & AI Engineer. LLMs, RAG, IA agéntica, visión por computador y sistemas de IA en producción.",
+    metaDescription: "Jorge Núñez Santiago - Senior AI Engineer que lleva IA a producción desde 2021: LLMs, agentes, RAG y visión por computador en tiempo real, de principio a fin.",
     keywords: "Ingeniero de IA, AI Engineer, LLM, IA agéntica, agentes de IA, RAG, LangChain, Machine Learning, Visión por computador, MLOps, Python, Jorge Núñez Santiago",
 
     timelineDescription: "Mi recorrido por la IA, el machine learning, la visión por computador y la IA agéntica",
