@@ -1,12 +1,14 @@
 ---
 import '../styles/global.css';
-import { CONTENT_STRINGS } from '../constants/personal-info';
+import { CONTENT_STRINGS, PERSONAL_INFO } from '../constants/personal-info';
 
 export interface Props {
 	title?: string;
 }
 
 const { title = 'Jorge Núñez Santiago' } = Astro.props;
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site);
+const imageUrl = new URL(PERSONAL_INFO.photoUrl, Astro.site);
 ---
 
 <!doctype html>
@@ -19,6 +21,19 @@ const { title = 'Jorge Núñez Santiago' } = Astro.props;
 		<meta name="description" content={CONTENT_STRINGS.metaDescription} />
 		<meta name="keywords" content={CONTENT_STRINGS.keywords} />
 		<title>{title}</title>
+		<link rel="canonical" href={canonicalUrl} />
+
+		<!-- Link previews (LinkedIn, Slack, WhatsApp, X) -->
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content={canonicalUrl} />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={CONTENT_STRINGS.metaDescription} />
+		<meta property="og:image" content={imageUrl} />
+		<meta property="og:image:alt" content={PERSONAL_INFO.name} />
+		<meta name="twitter:card" content="summary" />
+		<meta name="twitter:title" content={title} />
+		<meta name="twitter:description" content={CONTENT_STRINGS.metaDescription} />
+		<meta name="twitter:image" content={imageUrl} />
 	</head>
 	<body class="antialiased">
 		<slot />

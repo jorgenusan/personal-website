@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Jorge Núñez Santiago - CV</title>
+  <meta name="author" content="Jorge Núñez Santiago">
+  <link rel="stylesheet" href="cv.css">
+</head>
+<body>
+  <header>
+    <h1>Jorge Núñez Santiago</h1>
+    <p class="headline">Senior Product Engineer &amp; AI Engineer</p>
+    <p class="contact">
+      Vigo, España |
+      <a href="mailto:jorge.nusan@gmail.com">jorge.nusan@gmail.com</a> |
+      <a href="https://linkedin.com/in/jorgenusan">linkedin.com/in/jorgenusan</a> |
+      <a href="https://github.com/jorgenusan">github.com/jorgenusan</a> |
+      <a href="https://jorge-nunez-website.vercel.app/">jorge-nunez-website.vercel.app</a>
+    </p>
+  </header>
+
+  <section>
+    <h2>Perfil</h2>
+    <p>
+      Ingeniero de IA con más de 5 años de experiencia llevando a producción sistemas de machine learning y LLMs:
+      chatbots y RAG, pipelines de clasificación con IA, visión por computador en tiempo real y los backends
+      <span class="nw">cloud-native</span> que los sostienen. Acostumbrado a llevar proyectos de principio a fin, desde las decisiones
+      técnicas hasta las conversaciones de producto con fundadores. Actualmente centrado en IA agéntica: diseño,
+      desarrollo y despliegue de agentes de IA y sistemas basados en LLMs que funcionen de forma fiable en
+      producción.
+    </p>
+  </section>
+
+  <section class="skills">
+    <h2>Competencias técnicas</h2>
+    <p><strong>IA y LLMs:</strong> IA agéntica (Agentic AI), LLMs, RAG, LangChain, bases de datos vectoriales, chatbots, Azure OpenAI, embeddings, salidas estructuradas, evaluación de LLMs, n8n, agentes de programación con IA, <span class="nw">Text-to-Speech</span> (TTS)</p>
+    <p><strong>Machine Learning:</strong> Computer Vision, Deep Learning, PyTorch, NVIDIA DeepStream, detección y seguimiento de objetos, MLOps</p>
+    <p><strong>Backend y datos:</strong> Python, FastAPI, APIs REST, Kafka, PostgreSQL, SQLAlchemy, Playwright, TypeScript, Angular, .NET</p>
+    <p><strong>Cloud y DevOps:</strong> Docker, Kubernetes, Helm, Argo, Azure, Google Cloud, AWS, migraciones cloud, CI/CD, GitHub Actions</p>
+  </section>
+
+  <section>
+    <h2>Experiencia profesional</h2>
+
+    <div class="job">
+      <p class="job-title">Senior Product Engineer &amp; AI Engineer</p>
+      <p class="job-meta">Waizard | Sept 2024 - Actualidad</p>
+      <p>Desarrollo e implementación de productos de IA y cloud para startups y empresas establecidas.</p>
+
+      <p class="sub">Plataforma de automatización de facturación legal: IA y backend (proyecto principal)</p>
+      <ul>
+        <li>Ingeniero backend y de IA principal en una plataforma en producción que automatiza de extremo a extremo la facturación legal y la apelación de deducciones, para que grandes empresas dejen de perder millones de dólares en deducciones de facturas que no se apelaban, y que sustituye varias herramientas de distintos proveedores por una sola plataforma.</li>
+        <li>Diseño y desarrollo del servicio de clasificación con IA de la plataforma sobre Azure OpenAI: pipeline híbrido de reglas deterministas, similitud por embeddings (centroide más cercano) y clasificación con LLM con salidas estructuradas, niveles de confianza y justificación. Cerca del 98% del tráfico se resuelve sin llamar al modelo, lo que mantiene bajos el coste y la latencia.</li>
+        <li>Evaluación offline para comparar variantes de modelo y ajustar umbrales, y robustez del servicio ante caídas del proveedor y entradas malformadas.</li>
+        <li>Diseño y responsabilidad de pipelines de ingesta desde varias plataformas de <span class="nw">e-billing</span> de terceros (automatización de navegador, parsing de documentos), que alimentan en producción más de 100K facturas, ~400K deducciones y más de 3M de líneas de facturación.</li>
+        <li>Liderazgo de grandes onboardings de clientes (más de 70 cuentas en un solo onboarding) y cargas históricas de datos en producción, con suites automáticas de validación de calidad de datos.</li>
+        <li>Modelado de flujos de facturación complejos: facturas, deducciones, apelaciones y plazos.</li>
+      </ul>
+
+      <p class="sub">Chatbots con LLMs y RAG</p>
+      <ul>
+        <li>Desarrollo y despliegue de múltiples chatbots con LLMs y sistemas RAG para clientes, con LangChain y bases de datos vectoriales.</li>
+        <li>Asistente de IA para un sistema de seguros de salud de Arabia Saudí (n8n + LLMs): los clientes consultan su póliza privada, abren reclamaciones y consultan hospitales y operaciones cubiertos.</li>
+      </ul>
+
+      <p class="sub">Flycopi: producto de <span class="nw">Text-to-Speech</span> (TTS)</p>
+      <ul>
+        <li>Responsable del proyecto de principio a fin: desarrollo de toda la parte de IA y backend, y definición de la dirección de producto en reuniones periódicas con el CEO.</li>
+      </ul>
+
+      <p class="sub">Migración cloud para una empresa líder de Arabia Saudí</p>
+      <ul>
+        <li>Migración de ~20 servicios y varias bases de datos de Linode y DigitalOcean a Google Cloud con clientes usando el producto: sin pérdida de datos, un único corte de fin de semana e infraestructura más rápida y segura.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-title">Machine Learning Developer</p>
+      <p class="job-meta">Antexia Technologies S.L. (Grupo Indra) | Oct 2023 - Sept 2024</p>
+      <ul>
+        <li>Responsable de Análisis Visual en un producto de detección de drones en tiempo real: decisiones tecnológicas, arquitectura e implementación del área, reportando directamente a dirección.</li>
+        <li>Analítica de vídeo en tiempo real con NVIDIA DeepStream: integración de múltiples cámaras, fusión con datos de radar, seguimiento automático de objetivos y sistema de alarmas, conectados mediante Kafka.</li>
+        <li>Entrenamiento de modelos de visión por computador y despliegue de los pipelines que procesan vídeo en directo.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-title">Machine Learning Researcher</p>
+      <p class="job-meta">Gradiant | Sept 2021 - Oct 2023</p>
+      <ul>
+        <li>Investigación y desarrollo en visión por computador: modelos de detección, clasificación y segmentación, desde el entrenamiento hasta el despliegue.</li>
+        <li>Corresponsable de la plantilla interna de IA para entrenar y desplegar modelos, usada por ~40 ingenieros del área: revisión de contribuciones, dirección de la plantilla e implementación de mejoras.</li>
+        <li>Desarrollo de aplicaciones y APIs para la gestión de modelos, y de la infraestructura del pipeline de entrenamiento y despliegue.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-title">Full Stack Developer</p>
+      <p class="job-meta">Coremain | Abr 2021 - Sept 2021</p>
+      <ul>
+        <li>Desarrollo de aplicaciones web con Angular y TypeScript, y de APIs en .NET para la gestión de datos y la automatización de procesos.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Proyectos</h2>
+    <p class="edu"><strong>Rolda</strong> | Copropietario | rolda.es</p>
+    <ul>
+      <li>SaaS de control horario y fichaje para pymes en España: apps web, iOS y Android y modo kiosco compartido, con el registro de jornada que exige la ley, gestión de ausencias y vacaciones, analítica de horas y cuentas multiempresa para gestorías.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Formación</h2>
+    <p class="edu"><strong>Curso de Especialización en Inteligencia Artificial y Big Data</strong> | IES de Teis | 2021 - 2022</p>
+    <p class="edu"><strong>Técnico Superior en Desarrollo de Aplicaciones Multiplataforma</strong> | IES Leliadoura | 2019 - 2021 | Matrícula de Honor</p>
+    <p class="edu"><strong>Grado en Física (sin finalizar)</strong> | Universidad de Valladolid | 2014 - 2018</p>
+  </section>
+
+  <section>
+    <h2>Idiomas</h2>
+    <p>Español (nativo) | Gallego (nativo) | Inglés (C1)</p>
+  </section>
+</body>
+</html>

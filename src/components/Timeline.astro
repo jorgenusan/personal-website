@@ -75,6 +75,24 @@ const { items } = Astro.props;
                 {item.description}
               </p>
 
+              <!-- Highlighted projects -->
+              {item.highlights && item.highlights.length > 0 && (
+                <div class="mb-4 sm:mb-6">
+                  <div class="flex items-center gap-2 mb-2 sm:mb-3">
+                    <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
+                    <span class="text-xs sm:text-sm font-medium text-gray-700">Key projects</span>
+                  </div>
+                  <ul class="space-y-2 sm:space-y-3">
+                    {item.highlights.map(highlight => (
+                      <li class={`rounded-lg p-3 text-sm leading-relaxed ${highlight.featured ? 'bg-blue-50/70 border border-blue-100' : 'bg-gray-50 border border-gray-100'}`}>
+                        <span class="block font-semibold text-gray-900 mb-1">{highlight.title}</span>
+                        <span class="text-gray-600">{highlight.description}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
               <!-- Technologies with enhanced styling - better mobile layout -->
               {item.technologies && item.technologies.length > 0 && (
                 <div class="mt-auto">

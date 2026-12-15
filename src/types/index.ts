@@ -10,6 +10,13 @@ export interface PersonalInfo extends ContactInfo {
   description: string;
   photoUrl: string;
   cvUrl: string;
+  cvUrlEs: string;
+}
+
+export interface TimelineHighlight {
+  title: string;
+  description: string;
+  featured?: boolean;
 }
 
 export interface TimelineItem {
@@ -20,6 +27,7 @@ export interface TimelineItem {
   companyLogo?: string;
   period: string;
   description: string;
+  highlights?: TimelineHighlight[];
   technologies?: string[];
   current?: boolean;
 }
@@ -29,7 +37,9 @@ export interface Project {
   title: string;
   description: string;
   technologies: string[];
+  role?: string;
   githubUrl?: string;
+  websiteUrl?: string;
   imageUrl?: string;
   featured?: boolean;
 }

@@ -11,12 +11,13 @@ import { timelineData } from '../data/timeline';
 import { projectsData } from '../data/projects';
 ---
 
-<Layout title="Jorge Núñez Santiago - AI Engineer">
+<Layout title="Jorge Núñez Santiago - AI Engineer | LLMs, RAG & Agentic AI">
 	<Hero 
 		name={PERSONAL_INFO.name}
 		title={PERSONAL_INFO.title}
 		description={PERSONAL_INFO.description}
 		photoUrl={PERSONAL_INFO.photoUrl}
+		cvUrl={PERSONAL_INFO.cvUrl}
 		email={PERSONAL_INFO.email}
 		githubUrl={PERSONAL_INFO.githubUrl}
 		linkedinUrl={PERSONAL_INFO.linkedinUrl}
@@ -26,6 +27,7 @@ import { projectsData } from '../data/projects';
 	
 	<Resume 
 		cvUrl={PERSONAL_INFO.cvUrl}
+		cvUrlEs={PERSONAL_INFO.cvUrlEs}
 	/>
 	
 	<Projects projects={projectsData} />

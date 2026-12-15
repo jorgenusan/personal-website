@@ -65,7 +65,7 @@ const getProjectIcon = (projectId: string) => {
               <img 
                 src={project.imageUrl} 
                 alt={`${project.title} preview`}
-                class="w-full h-full object-cover"
+                class="w-full h-full object-cover object-top"
               />
             ) : (
               <div class="text-center" set:html={getProjectIcon(project.id)} />
@@ -78,7 +78,12 @@ const getProjectIcon = (projectId: string) => {
               <h3 class="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-gray-800 transition-colors duration-300">
                 {project.title}
               </h3>
-              {project.featured && (
+              {project.role && (
+                <span class="bg-gray-100 text-gray-700 text-xs font-semibold px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-full border border-gray-200">
+                  {project.role}
+                </span>
+              )}
+              {!project.role && project.featured && (
                 <span class="bg-blue-50 text-blue-600 text-xs font-semibold px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-full border border-blue-100">
                   Featured
                 </span>
@@ -104,6 +109,19 @@ const getProjectIcon = (projectId: string) => {
 
             <!-- Action Button -->
             <div class="mt-auto">
+              {project.websiteUrl && (
+                <a
+                  href={project.websiteUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-5 py-3 text-white bg-gray-900 hover:bg-gray-800 rounded-lg transition-all duration-200 text-sm font-semibold shadow-md hover:shadow-lg hover:-translate-y-0.5 w-full justify-center"
+                >
+                  Visit {project.title}
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                </a>
+              )}
               {project.githubUrl && (
                 <GitHubButton githubUrl={project.githubUrl} />
               )}

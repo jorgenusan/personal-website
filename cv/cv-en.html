@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Jorge Núñez Santiago - CV</title>
+  <meta name="author" content="Jorge Núñez Santiago">
+  <link rel="stylesheet" href="cv.css">
+</head>
+<body>
+  <header>
+    <h1>Jorge Núñez Santiago</h1>
+    <p class="headline">Senior Product Engineer &amp; AI Engineer</p>
+    <p class="contact">
+      Vigo, Spain |
+      <a href="mailto:jorge.nusan@gmail.com">jorge.nusan@gmail.com</a> |
+      <a href="https://linkedin.com/in/jorgenusan">linkedin.com/in/jorgenusan</a> |
+      <a href="https://github.com/jorgenusan">github.com/jorgenusan</a> |
+      <a href="https://jorge-nunez-website.vercel.app/">jorge-nunez-website.vercel.app</a>
+    </p>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p>
+      AI Engineer with 5+ years of experience taking machine learning and LLM systems to production: LLM chatbots
+      and RAG, AI classification pipelines, <span class="nw">real-time</span> computer vision and the <span class="nw">cloud-native</span> backends behind them.
+      Used to owning projects end to end, from technical decisions to product conversations with founders.
+      Currently focused on agentic AI: designing, building and deploying AI agents and <span class="nw">LLM-powered</span> systems that
+      run reliably in production.
+    </p>
+  </section>
+
+  <section class="skills">
+    <h2>Skills</h2>
+    <p><strong>AI &amp; LLMs:</strong> Agentic AI, LLMs, RAG, LangChain, Vector Databases, Chatbots, Azure OpenAI, Embeddings, Structured Outputs, LLM Evaluation, n8n, AI Coding Agents, <span class="nw">Text-to-Speech</span> (TTS)</p>
+    <p><strong>Machine Learning:</strong> Computer Vision, Deep Learning, PyTorch, NVIDIA DeepStream, Object Detection and Tracking, MLOps</p>
+    <p><strong>Backend &amp; Data:</strong> Python, FastAPI, REST APIs, Kafka, PostgreSQL, SQLAlchemy, Playwright, TypeScript, Angular, .NET</p>
+    <p><strong>Cloud &amp; DevOps:</strong> Docker, Kubernetes, Helm, Argo, Azure, Google Cloud, AWS, Cloud Migration, CI/CD, GitHub Actions</p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="job">
+      <p class="job-title">Senior Product Engineer &amp; AI Engineer</p>
+      <p class="job-meta">Waizard | Sep 2024 - Present</p>
+      <p>Development and implementation of AI and cloud products for <span class="nw">start-ups</span> and established companies.</p>
+
+      <p class="sub">Legal billing automation platform: AI &amp; backend (key project)</p>
+      <ul>
+        <li>Core backend and AI engineer on a production platform that automates legal billing and deduction appeals end to end, helping enterprise clients stop losing millions of dollars on unappealed invoice deductions and replacing several vendor tools with a single platform.</li>
+        <li>Designed and built the platform's AI classification service on Azure OpenAI: a hybrid pipeline of deterministic rules, embedding <span class="nw">nearest-centroid</span> matching and LLM classification with structured outputs, confidence scores and justifications. About 98% of traffic is resolved before any model call, keeping LLM cost and latency low.</li>
+        <li>Built offline evaluation to compare model variants and tune thresholds, and hardened the service against provider outages and malformed input.</li>
+        <li>Built and owned data ingestion pipelines from multiple <span class="nw">third-party</span> <span class="nw">e-billing</span> platforms (browser automation, document parsing), feeding a production dataset of 100K+ invoices, ~400K deductions and 3M+ billing line items.</li>
+        <li>Led large customer onboardings (70+ client accounts in a single onboarding) and historical data backfills in production, backed by automated data quality validation suites.</li>
+        <li>Modelled complex billing workflows: invoices, deductions, appeals and deadlines.</li>
+      </ul>
+
+      <p class="sub">LLM chatbots &amp; RAG</p>
+      <ul>
+        <li>Built and deployed multiple LLM chatbots and RAG systems for clients with LangChain and vector databases.</li>
+        <li>Built an AI assistant for a healthcare insurance system in Saudi Arabia (n8n + LLMs): customers ask about their private insurance policy, file claims and check covered hospitals and procedures.</li>
+      </ul>
+
+      <p class="sub">Flycopi: <span class="nw">text-to-speech</span> (TTS) product</p>
+      <ul>
+        <li>Led the project end to end: built the full AI and backend, and shaped product direction in regular meetings with the CEO.</li>
+      </ul>
+
+      <p class="sub">Cloud migration for a leading company in Saudi Arabia</p>
+      <ul>
+        <li>Migrated ~20 services and several databases from Linode and DigitalOcean to Google Cloud while customers were actively using the product: zero data loss, a single weekend cutover, and faster, more secure infrastructure.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-title">Machine Learning Developer</p>
+      <p class="job-meta">Antexia Technologies S.L. (Indra Group) | Oct 2023 - Sep 2024</p>
+      <ul>
+        <li>Head of Visual Analysis for a <span class="nw">real-time</span> drone detection product: owned the technology choices, architecture and implementation of the area, reporting directly to management.</li>
+        <li>Built <span class="nw">real-time</span> video analytics with NVIDIA DeepStream: <span class="nw">multi-camera</span> integration, radar data fusion, automatic target tracking and an alarm system, connected through Kafka.</li>
+        <li>Trained computer vision models and deployed the pipelines that process live video streams.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-title">Machine Learning Researcher</p>
+      <p class="job-meta">Gradiant | Sep 2021 - Oct 2023</p>
+      <ul>
+        <li>Computer vision research and development: detection, classification and segmentation models, from training to deployment.</li>
+        <li><span class="nw">Co-owned</span> the internal AI template for training and deploying models, used by ~40 engineers across the area: reviewed contributions, set its direction and shipped improvements.</li>
+        <li>Built applications and APIs for model management and interaction, and the infrastructure behind the training and deployment pipeline.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-title">Full Stack Developer</p>
+      <p class="job-meta">Coremain | Apr 2021 - Sep 2021</p>
+      <ul>
+        <li>Developed web applications with Angular and TypeScript, and .NET APIs for data management and process automation.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <p class="edu"><strong>Rolda</strong> | Co-owner | rolda.es</p>
+    <ul>
+      <li>SaaS for employee time tracking and attendance for Spanish SMEs: web, iOS and Android apps and a shared kiosk mode, with the working-hours record required by Spanish labour law, absence and holiday management, hours analytics and multi-company accounts for accounting firms.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <p class="edu"><strong>Specialisation Course in Artificial Intelligence and Big Data</strong> | IES de Teis | 2021 - 2022</p>
+    <p class="edu"><strong>Higher Technician in Multiplatform Application Development</strong> | IES Leliadoura | 2019 - 2021 | Graduated with Honours</p>
+    <p class="edu"><strong>Bachelor's Degree in Physics (not completed)</strong> | University of Valladolid | 2014 - 2018</p>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <p>Spanish (native) | Galician (native) | English (C1)</p>
+  </section>
+</body>
+</html>

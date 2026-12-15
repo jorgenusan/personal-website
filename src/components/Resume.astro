@@ -5,9 +5,10 @@ import { CONTENT_STRINGS } from '../constants/personal-info';
 
 export interface Props {
   cvUrl: string;
+  cvUrlEs: string;
 }
 
-const { cvUrl } = Astro.props;
+const { cvUrl, cvUrlEs } = Astro.props;
 ---
 
 <section class="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-white">
@@ -67,6 +68,10 @@ const { cvUrl } = Astro.props;
             download={true}
           />
         </div>
+        <p class="mt-4 text-center text-sm text-gray-500">
+          Also available in
+          <a href={cvUrlEs} target="_blank" rel="noopener noreferrer" class="font-medium text-blue-600 hover:text-blue-700">Spanish (PDF)</a>
+        </p>
       </div>
     </div>
   </div>
