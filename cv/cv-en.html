@@ -32,7 +32,7 @@
 
   <section class="skills">
     <h2>Skills</h2>
-    <p><strong>AI &amp; LLMs:</strong> Agentic AI, LLMs, RAG, LangChain, Vector Databases, Chatbots, Azure OpenAI, Embeddings, Structured Outputs, LLM Evaluation, n8n, AI Coding Agents, <span class="nw">Text-to-Speech</span> (TTS)</p>
+    <p><strong>AI &amp; LLMs:</strong> Agentic AI, LLMs, RAG, LangChain, Vector Databases, Chatbots, Azure OpenAI, Embeddings, Tool Calling, Guardrails, Structured Outputs, LLM Evaluation, n8n, AI Coding Agents, <span class="nw">Text-to-Speech</span> (TTS)</p>
     <p><strong>Machine Learning:</strong> Computer Vision, Deep Learning, PyTorch, NVIDIA DeepStream, Object Detection and Tracking, MLOps</p>
     <p><strong>Backend &amp; Data:</strong> Python, FastAPI, REST APIs, Kafka, PostgreSQL, SQLAlchemy, Playwright, TypeScript, Angular, .NET</p>
     <p><strong>Cloud &amp; DevOps:</strong> Docker, Kubernetes, Helm, Argo, Azure, Google Cloud, AWS, Cloud Migration, CI/CD, GitHub Actions</p>
@@ -49,17 +49,18 @@
       <p class="sub">Legal billing automation platform: AI &amp; backend (key project)</p>
       <ul>
         <li>Core backend and AI engineer on a production platform that automates legal billing and deduction appeals end to end, helping enterprise clients stop losing millions of dollars on unappealed invoice deductions and replacing several vendor tools with a single platform.</li>
-        <li>Designed and built the platform's AI classification service on Azure OpenAI: a hybrid pipeline of deterministic rules, embedding <span class="nw">nearest-centroid</span> matching and LLM classification with structured outputs, confidence scores and justifications. About 98% of traffic is resolved before any model call, keeping LLM cost and latency low.</li>
+        <li>Cut model calls to ~2% of traffic by designing the platform's hybrid AI classifier on Azure OpenAI: deterministic rules first, then embedding similarity, then LLM classification with structured outputs, confidence scores and justifications, keeping LLM cost and latency low.</li>
         <li>Built offline evaluation to compare model variants and tune thresholds, and hardened the service against provider outages and malformed input.</li>
         <li>Built and owned data ingestion pipelines from multiple <span class="nw">third-party</span> <span class="nw">e-billing</span> platforms (browser automation, document parsing), feeding a production dataset of 100K+ invoices, ~400K deductions and 3M+ billing line items.</li>
         <li>Led large customer onboardings (70+ client accounts in a single onboarding) and historical data backfills in production, backed by automated data quality validation suites.</li>
         <li>Modelled complex billing workflows: invoices, deductions, appeals and deadlines.</li>
       </ul>
 
-      <p class="sub">LLM chatbots &amp; RAG</p>
+      <p class="sub">LLM agents, chatbots &amp; RAG</p>
       <ul>
-        <li>Built and deployed multiple LLM chatbots and RAG systems for clients with LangChain and vector databases.</li>
-        <li>Built an AI assistant for a healthcare insurance system in Saudi Arabia (n8n + LLMs): customers ask about their private insurance policy, file claims and check covered hospitals and procedures.</li>
+        <li>Shipped LLM assistants and RAG systems to production for several clients, from retrieval design and vector search (LangChain, vector databases) to deployment.</li>
+        <li>Built and deployed to production a WhatsApp AI agent for a healthcare insurance company in Saudi Arabia (n8n + LLMs): <span class="nw">7–8</span> tools to open and track support tickets, manage the Zoho ticketing integration and check coverage against the policy documents, with verification steps and guardrails across the flow.</li>
+        <li>Main challenge: preventing hallucinations about health coverage. Tuned retrieval over <span class="nw">30–50</span> policy documents (PDF, Excel, PowerPoint) and the model so the agent only confirms a hospital or treatment as covered when the documents support it.</li>
       </ul>
 
       <p class="sub">Flycopi: <span class="nw">text-to-speech</span> (TTS) product</p>

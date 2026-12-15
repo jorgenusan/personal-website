@@ -20,12 +20,12 @@ const jobs: Job[] = [
 				highlights: [
 					{
 						title: "Legal billing automation platform (AI & backend)",
-						description: "Core backend and AI engineer on a production platform that automates legal billing and deduction appeals, helping enterprise clients stop losing millions of dollars on unappealed deductions. Designed and built its AI classification service: a hybrid pipeline of deterministic rules, embeddings and LLM classification with structured outputs, resolving ~98% of traffic before any model call. Built ingestion pipelines from multiple e-billing platforms feeding 100K+ invoices and 3M+ billing lines, and led onboardings of 70+ client accounts.",
+						description: "Core backend and AI engineer on a production platform that automates legal billing and deduction appeals, helping enterprise clients stop losing millions of dollars on unappealed deductions. Designed its hybrid AI classifier (rules, then embeddings, then an LLM with structured outputs), cutting model calls to ~2% of traffic. Built ingestion pipelines from multiple e-billing platforms feeding 100K+ invoices and 3M+ billing lines, and led onboardings of 70+ client accounts.",
 						featured: true
 					},
 					{
-						title: "LLM chatbots & RAG",
-						description: "Multiple LLM chatbots and RAG systems for clients with LangChain and vector databases, including an AI assistant for a Saudi healthcare insurance system where customers query their policy, file claims and check covered hospitals and procedures."
+						title: "LLM agents, chatbots & RAG",
+						description: "LLM assistants and RAG systems in production for several clients (LangChain, vector databases). For a Saudi healthcare insurer, a WhatsApp agent with 7–8 tools that opens and tracks support tickets in Zoho and checks coverage against 30–50 policy documents, with guardrails tuned so it never confirms a hospital or treatment the documents do not cover."
 					},
 					{
 						title: "Flycopi (text-to-speech product)",
@@ -43,12 +43,12 @@ const jobs: Job[] = [
 				highlights: [
 					{
 						title: "Plataforma de automatización de facturación legal (IA y backend)",
-						description: "Ingeniero backend y de IA principal en una plataforma en producción que automatiza la facturación legal y la apelación de deducciones, para que grandes empresas dejen de perder millones de dólares en deducciones que no se apelaban. Diseñé y construí su servicio de clasificación con IA: un pipeline híbrido de reglas deterministas, embeddings y clasificación con LLM con salidas estructuradas, que resuelve ~98% del tráfico sin llamar al modelo. Pipelines de ingesta desde varias plataformas de e-billing con más de 100K facturas y 3M de líneas de facturación, y onboardings de más de 70 cuentas de clientes.",
+						description: "Ingeniero backend y de IA principal en una plataforma en producción que automatiza la facturación legal y la apelación de deducciones, para que grandes empresas dejen de perder millones de dólares en deducciones que no se apelaban. Diseñé su clasificador híbrido de IA (reglas, después embeddings y por último un LLM con salidas estructuradas), que reduce las llamadas a modelos a ~2% del tráfico. Pipelines de ingesta desde varias plataformas de e-billing con más de 100K facturas y 3M de líneas de facturación, y onboardings de más de 70 cuentas de clientes.",
 						featured: true
 					},
 					{
-						title: "Chatbots con LLMs y RAG",
-						description: "Múltiples chatbots con LLMs y sistemas RAG para clientes con LangChain y bases de datos vectoriales, entre ellos un asistente de IA para un sistema de seguros de salud de Arabia Saudí donde los clientes consultan su póliza, abren reclamaciones y ven los hospitales y operaciones cubiertos."
+						title: "Agentes con LLMs, chatbots y RAG",
+						description: "Asistentes con LLMs y sistemas RAG en producción para varios clientes (LangChain, bases de datos vectoriales). Para una aseguradora de salud de Arabia Saudí, un agente por WhatsApp con 7–8 herramientas que abre y consulta tickets de soporte en Zoho y comprueba coberturas contra 30–50 documentos de pólizas, con guardrails ajustados para que nunca confirme un hospital o tratamiento que la documentación no cubre."
 					},
 					{
 						title: "Flycopi (producto de text-to-speech)",
