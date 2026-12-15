@@ -4,15 +4,6 @@ export interface ContactInfo {
   linkedinUrl: string;
 }
 
-export interface PersonalInfo extends ContactInfo {
-  name: string;
-  title: string;
-  description: string;
-  photoUrl: string;
-  cvUrl: string;
-  cvUrlEs: string;
-}
-
 export interface TimelineHighlight {
   title: string;
   description: string;

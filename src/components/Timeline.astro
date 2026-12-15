@@ -3,19 +3,21 @@ import SectionHeader from './SectionHeader.astro';
 import TechTag from './TechTag.astro';
 import type { TimelineItem } from '../types';
 import { CONTENT_STRINGS } from '../constants/personal-info';
+import { UI, type Lang } from '../i18n/ui';
 
 export interface Props {
   items: TimelineItem[];
+  lang: Lang;
 }
 
-const { items } = Astro.props;
+const { items, lang } = Astro.props;
 ---
 
 <section class="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-gray-50">
   <div class="max-w-4xl mx-auto">
     <SectionHeader 
-      title="Professional Journey"
-      description={CONTENT_STRINGS.timelineDescription}
+      title={UI[lang].journeyTitle}
+      description={CONTENT_STRINGS[lang].timelineDescription}
     />
 
     <div class="relative">
@@ -80,7 +82,7 @@ const { items } = Astro.props;
                 <div class="mb-4 sm:mb-6">
                   <div class="flex items-center gap-2 mb-2 sm:mb-3">
                     <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
-                    <span class="text-xs sm:text-sm font-medium text-gray-700">Key projects</span>
+                    <span class="text-xs sm:text-sm font-medium text-gray-700">{UI[lang].keyProjects}</span>
                   </div>
                   <ul class="space-y-2 sm:space-y-3">
                     {item.highlights.map(highlight => (
@@ -98,7 +100,7 @@ const { items } = Astro.props;
                 <div class="mt-auto">
                   <div class="flex items-center gap-2 mb-2 sm:mb-3">
                     <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
-                    <span class="text-xs sm:text-sm font-medium text-gray-700">Technologies</span>
+                    <span class="text-xs sm:text-sm font-medium text-gray-700">{UI[lang].technologies}</span>
                   </div>
                   <div class="flex flex-wrap gap-1 sm:gap-1.5">
                     {item.technologies.map(tech => (

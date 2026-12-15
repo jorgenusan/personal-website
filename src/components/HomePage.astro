@@ -1,0 +1,48 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from './Hero.astro';
+import Timeline from './Timeline.astro';
+import Projects from './Projects.astro';
+import Resume from './Resume.astro';
+import Contact from './Contact.astro';
+import Footer from './Footer.astro';
+import { PERSONAL_INFO, PERSONAL_TEXT } from '../constants/personal-info';
+import { timelineData } from '../data/timeline';
+import { projectsData } from '../data/projects';
+import type { Lang } from '../i18n/ui';
+
+export interface Props {
+	lang: Lang;
+}
+
+const { lang } = Astro.props;
+---
+
+<Layout lang={lang}>
+	<Hero
+		name={PERSONAL_INFO.name}
+		title={PERSONAL_TEXT[lang].title}
+		description={PERSONAL_TEXT[lang].description}
+		photoUrl={PERSONAL_INFO.photoUrl}
+		cvUrl={PERSONAL_INFO.cvUrl[lang]}
+		email={PERSONAL_INFO.email}
+		githubUrl={PERSONAL_INFO.githubUrl}
+		linkedinUrl={PERSONAL_INFO.linkedinUrl}
+		lang={lang}
+	/>
+
+	<Timeline items={timelineData[lang]} lang={lang} />
+
+	<Resume lang={lang} />
+
+	<Projects projects={projectsData[lang]} lang={lang} />
+
+	<Contact
+		email={PERSONAL_INFO.email}
+		githubUrl={PERSONAL_INFO.githubUrl}
+		linkedinUrl={PERSONAL_INFO.linkedinUrl}
+		lang={lang}
+	/>
+
+	<Footer lang={lang} />
+</Layout>

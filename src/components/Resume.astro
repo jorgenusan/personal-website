@@ -1,21 +1,26 @@
 ---
 import SectionHeader from './SectionHeader.astro';
 import ResumeButton from './ResumeButton.astro';
-import { CONTENT_STRINGS } from '../constants/personal-info';
+import { CONTENT_STRINGS, PERSONAL_INFO } from '../constants/personal-info';
+import { UI, otherLang, type Lang } from '../i18n/ui';
 
 export interface Props {
-  cvUrl: string;
-  cvUrlEs: string;
+  lang: Lang;
 }
 
-const { cvUrl, cvUrlEs } = Astro.props;
+const { lang } = Astro.props;
+const text = CONTENT_STRINGS[lang];
+const ui = UI[lang];
+// Each language serves its own CV and links to the other one.
+const cvUrl = PERSONAL_INFO.cvUrl[lang];
+const otherCvUrl = PERSONAL_INFO.cvUrl[otherLang(lang)];
 ---
 
 <section class="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-white">
   <div class="max-w-4xl mx-auto">
     <SectionHeader 
-      title="Resume"
-      description={CONTENT_STRINGS.resumeSectionDescription}
+      title={ui.resumeTitle}
+      description={text.resumeSectionDescription}
       className="mb-16"
     />
 
@@ -30,9 +35,9 @@ const { cvUrl, cvUrlEs } = Astro.props;
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
             </svg>
           </div>
-          <h3 class="text-xl sm:text-2xl font-bold text-gray-900 mb-3 group-hover:text-gray-800 transition-colors duration-300">Professional Resume</h3>
+          <h3 class="text-xl sm:text-2xl font-bold text-gray-900 mb-3 group-hover:text-gray-800 transition-colors duration-300">{ui.resumeCardTitle}</h3>
           <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
-            {CONTENT_STRINGS.resumeDescription}
+            {text.resumeDescription}
           </p>
         </div>
 
@@ -41,16 +46,16 @@ const { cvUrl, cvUrlEs } = Astro.props;
           <div class="text-left">
             <div class="flex items-center justify-start gap-2 mb-2">
               <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
-              <span class="text-xs sm:text-sm font-medium text-gray-700">Experience</span>
+              <span class="text-xs sm:text-sm font-medium text-gray-700">{ui.experience}</span>
             </div>
-            <p class="text-sm sm:text-base text-gray-600">{CONTENT_STRINGS.experience}</p>
+            <p class="text-sm sm:text-base text-gray-600">{text.experience}</p>
           </div>
           <div class="text-left">
             <div class="flex items-center justify-start gap-2 mb-2">
               <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
-              <span class="text-xs sm:text-sm font-medium text-gray-700">Expertise</span>
+              <span class="text-xs sm:text-sm font-medium text-gray-700">{ui.expertise}</span>
             </div>
-            <p class="text-sm sm:text-base text-gray-600">{CONTENT_STRINGS.expertise}</p>
+            <p class="text-sm sm:text-base text-gray-600">{text.expertise}</p>
           </div>
         </div>
 
@@ -58,19 +63,19 @@ const { cvUrl, cvUrlEs } = Astro.props;
         <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
           <ResumeButton 
             href={cvUrl}
-            text="View Resume"
+            text={ui.viewResume}
             icon="view"
           />
           <ResumeButton 
             href={cvUrl}
-            text="Download PDF"
+            text={ui.downloadPdf}
             icon="download"
             download={true}
           />
         </div>
         <p class="mt-4 text-center text-sm text-gray-500">
-          Also available in
-          <a href={cvUrlEs} target="_blank" rel="noopener noreferrer" class="font-medium text-blue-600 hover:text-blue-700">Spanish (PDF)</a>
+          {ui.otherCvPrefix}
+          <a href={otherCvUrl} target="_blank" rel="noopener noreferrer" class="font-medium text-blue-600 hover:text-blue-700">{ui.otherCvLink}</a>
         </p>
       </div>
     </div>

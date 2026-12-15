@@ -1,41 +1,64 @@
 ---
 import '../styles/global.css';
 import { CONTENT_STRINGS, PERSONAL_INFO } from '../constants/personal-info';
+import { HOME_PATH, LANGS, UI, otherLang, type Lang } from '../i18n/ui';
 
 export interface Props {
+	lang: Lang;
 	title?: string;
 }
 
-const { title = 'Jorge Núñez Santiago' } = Astro.props;
-const canonicalUrl = new URL(Astro.url.pathname, Astro.site);
+const { lang, title = CONTENT_STRINGS[lang].pageTitle } = Astro.props;
+const text = CONTENT_STRINGS[lang];
+const canonicalUrl = new URL(HOME_PATH[lang], Astro.site);
 const imageUrl = new URL(PERSONAL_INFO.photoUrl, Astro.site);
+const switchLang = otherLang(lang);
+const OG_LOCALE: Record<Lang, string> = { en: 'en_US', es: 'es_ES' };
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<meta name="generator" content={Astro.generator} />
-		<meta name="description" content={CONTENT_STRINGS.metaDescription} />
-		<meta name="keywords" content={CONTENT_STRINGS.keywords} />
+		<meta name="description" content={text.metaDescription} />
+		<meta name="keywords" content={text.keywords} />
 		<title>{title}</title>
 		<link rel="canonical" href={canonicalUrl} />
 
+		<!-- Language versions, so search engines show each visitor the right one -->
+		{LANGS.map((l) => <link rel="alternate" hreflang={l} href={new URL(HOME_PATH[l], Astro.site)} />)}
+		<link rel="alternate" hreflang="x-default" href={new URL(HOME_PATH.en, Astro.site)} />
+
 		<!-- Link previews (LinkedIn, Slack, WhatsApp, X) -->
 		<meta property="og:type" content="website" />
+		<meta property="og:locale" content={OG_LOCALE[lang]} />
 		<meta property="og:url" content={canonicalUrl} />
 		<meta property="og:title" content={title} />
-		<meta property="og:description" content={CONTENT_STRINGS.metaDescription} />
+		<meta property="og:description" content={text.metaDescription} />
 		<meta property="og:image" content={imageUrl} />
 		<meta property="og:image:alt" content={PERSONAL_INFO.name} />
 		<meta name="twitter:card" content="summary" />
 		<meta name="twitter:title" content={title} />
-		<meta name="twitter:description" content={CONTENT_STRINGS.metaDescription} />
+		<meta name="twitter:description" content={text.metaDescription} />
 		<meta name="twitter:image" content={imageUrl} />
 	</head>
 	<body class="antialiased">
+		<nav class="fixed top-3 right-3 sm:top-5 sm:right-5 z-50" aria-label="Language">
+			<a
+				href={HOME_PATH[switchLang]}
+				hreflang={switchLang}
+				lang={switchLang}
+				title={UI[lang].switchTo}
+				class="inline-flex items-center gap-1 px-3 py-1.5 text-xs sm:text-sm font-semibold bg-white/90 backdrop-blur-sm text-gray-700 rounded-full border border-gray-200 shadow-sm hover:text-gray-900 hover:border-gray-300 hover:shadow-md transition-all duration-200"
+			>
+				<span class={lang === 'en' ? 'text-gray-900' : 'text-gray-400'}>EN</span>
+				<span class="text-gray-300">/</span>
+				<span class={lang === 'es' ? 'text-gray-900' : 'text-gray-400'}>ES</span>
+			</a>
+		</nav>
 		<slot />
 	</body>
 </html>

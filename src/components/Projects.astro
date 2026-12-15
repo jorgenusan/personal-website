@@ -4,12 +4,14 @@ import GitHubButton from './GitHubButton.astro';
 import TechTag from './TechTag.astro';
 import type { Project } from '../types';
 import { CONTENT_STRINGS } from '../constants/personal-info';
+import { UI, type Lang } from '../i18n/ui';
 
 export interface Props {
   projects: Project[];
+  lang: Lang;
 }
 
-const { projects } = Astro.props;
+const { projects, lang } = Astro.props;
 
 // Function to get project-specific icon
 const getProjectIcon = (projectId: string) => {
@@ -42,8 +44,8 @@ const getProjectIcon = (projectId: string) => {
 <section class="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-gray-50">
   <div class="max-w-6xl mx-auto">
     <SectionHeader 
-      title="Featured Projects"
-      description={CONTENT_STRINGS.projectsDescription}
+      title={UI[lang].projectsTitle}
+      description={CONTENT_STRINGS[lang].projectsDescription}
     />
 
     <div class={`grid grid-cols-1 gap-6 sm:gap-8 ${
@@ -98,7 +100,7 @@ const getProjectIcon = (projectId: string) => {
             <div class="mb-6 sm:mb-8">
               <div class="flex items-center gap-2 mb-2 sm:mb-3">
                 <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
-                <span class="text-xs sm:text-sm font-medium text-gray-700">Topics</span>
+                <span class="text-xs sm:text-sm font-medium text-gray-700">{UI[lang].topics}</span>
               </div>
               <div class="flex flex-wrap gap-1 sm:gap-1.5">
                 {project.technologies.map(tech => (
@@ -116,14 +118,14 @@ const getProjectIcon = (projectId: string) => {
                   rel="noopener noreferrer"
                   class="inline-flex items-center gap-2 px-5 py-3 text-white bg-gray-900 hover:bg-gray-800 rounded-lg transition-all duration-200 text-sm font-semibold shadow-md hover:shadow-lg hover:-translate-y-0.5 w-full justify-center"
                 >
-                  Visit {project.title}
+                  {UI[lang].visit} {project.title}
                   <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                   </svg>
                 </a>
               )}
               {project.githubUrl && (
-                <GitHubButton githubUrl={project.githubUrl} />
+                <GitHubButton githubUrl={project.githubUrl} label={UI[lang].viewOnGithub} />
               )}
             </div>
           </div>
