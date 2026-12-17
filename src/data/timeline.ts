@@ -19,8 +19,8 @@ const jobs: Job[] = [
 				description: "Development and implementation of AI and cloud technology products for start-ups and established companies. Specialised in LLMs and AI applications, as well as scalable cloud infrastructures.",
 				highlights: [
 					{
-						title: "Legal billing automation platform (AI & backend)",
-						description: "Core backend and AI engineer on a production platform that automates legal billing and deduction appeals, helping enterprise clients stop losing millions of dollars on unappealed deductions. Designed its hybrid AI classifier (rules, then embeddings, then an LLM with structured outputs), cutting model calls to ~2% of traffic. Built ingestion pipelines from multiple e-billing platforms feeding 100K+ invoices and 3M+ billing lines, and led onboardings of 70+ client accounts.",
+						title: "B2B platform that automates finance processes (AI & backend)",
+						description: "Backend and AI engineer in the team building a platform that automates finance processes for large companies. It classifies with AI in three steps (rules, then embeddings, then an LLM with structured outputs), so only ~2% of the traffic needs a model call. It brings in data from several external platforms, with large historical loads and automated quality checks.",
 						featured: true
 					},
 					{
@@ -42,8 +42,8 @@ const jobs: Job[] = [
 				description: "Desarrollo e implementación de productos de IA y cloud para startups y empresas establecidas. Especializado en LLMs y aplicaciones de IA, así como en infraestructuras cloud escalables.",
 				highlights: [
 					{
-						title: "Plataforma de automatización de facturación legal (IA y backend)",
-						description: "Ingeniero backend y de IA principal en una plataforma en producción que automatiza la facturación legal y la apelación de deducciones, para que grandes empresas dejen de perder millones de dólares en deducciones que no se apelaban. Diseñé su clasificador híbrido de IA (reglas, después embeddings y por último un LLM con salidas estructuradas), que reduce las llamadas a modelos a ~2% del tráfico. Pipelines de ingesta desde varias plataformas de e-billing con más de 100K facturas y 3M de líneas de facturación, y onboardings de más de 70 cuentas de clientes.",
+						title: "Plataforma B2B que automatiza procesos financieros (IA y backend)",
+						description: "Ingeniero backend y de IA en el equipo que desarrolla una plataforma que automatiza procesos financieros de grandes empresas. Clasifica con IA en tres pasos (reglas, después embeddings y por último un LLM con salidas estructuradas), así que solo ~2% del tráfico necesita llamar a un modelo. Integra datos de varias plataformas externas, con grandes cargas históricas y controles automáticos de calidad.",
 						featured: true
 					},
 					{

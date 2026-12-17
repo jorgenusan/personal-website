@@ -22,7 +22,7 @@
   <section>
     <h2>Summary</h2>
     <p>
-      AI Engineer shipping AI to production since 2021: first <span class="nw">real-time</span> computer vision, now LLMs and agents. I cover everything it takes to make it work in production: the model, the backend, the infrastructure and the product. Recent work includes an LLM classifier that cuts model calls to ~2% of traffic, a WhatsApp agent with tools and guardrails for a health insurer, and RAG systems for several clients. Currently focused on agentic AI: AI agents and <span class="nw">LLM-powered</span> systems that run reliably in production.
+      AI Engineer shipping AI to production since 2021: first <span class="nw">real-time</span> computer vision, now LLMs and agents. I cover everything it takes to make it work in production: the model, the backend, the infrastructure and the product. Recent projects include a platform with a hybrid AI classifier that only needs a model for ~2% of its traffic, a WhatsApp agent with tools and guardrails for a health insurer, and RAG systems for several clients. Currently focused on agentic AI: AI agents and <span class="nw">LLM-powered</span> systems that run reliably in production.
     </p>
   </section>
 
@@ -42,14 +42,12 @@
       <p class="job-meta">Waizard | Sep 2024 - Present</p>
       <p>Development and implementation of AI and cloud products for <span class="nw">start-ups</span> and established companies.</p>
 
-      <p class="sub">Legal billing automation platform: AI &amp; backend (key project)</p>
+      <p class="sub">B2B platform that automates finance processes: AI &amp; backend (key project)</p>
       <ul>
-        <li>Core backend and AI engineer on a production platform that automates legal billing and deduction appeals end to end, helping enterprise clients stop losing millions of dollars on unappealed invoice deductions and replacing several vendor tools with a single platform.</li>
-        <li>Cut model calls to ~2% of traffic by designing the platform's hybrid AI classifier on Azure OpenAI: deterministic rules first, then embedding similarity, then LLM classification with structured outputs, confidence scores and justifications, keeping LLM cost and latency low.</li>
-        <li>Built offline evaluation to compare model variants and tune thresholds, and hardened the service against provider outages and malformed input.</li>
-        <li>Built and owned data ingestion pipelines from multiple <span class="nw">third-party</span> <span class="nw">e-billing</span> platforms (browser automation, document parsing), feeding a production dataset of 100K+ invoices, ~400K deductions and 3M+ billing line items.</li>
-        <li>Led large customer onboardings (70+ client accounts in a single onboarding) and historical data backfills in production, backed by automated data quality validation suites.</li>
-        <li>Modelled complex billing workflows: invoices, deductions, appeals and deadlines.</li>
+        <li>Backend and AI engineer in the team building a platform that automates finance processes for large companies (Python, FastAPI, Kafka, PostgreSQL, Kubernetes, Azure).</li>
+        <li>AI classification in three steps on Azure OpenAI: deterministic rules, then embedding similarity, then an LLM with structured outputs, confidence scores and justifications. Only ~2% of the traffic needs a model call, which keeps cost and latency low.</li>
+        <li>Offline evaluation to compare model variants and tune thresholds, and a service that withstands provider outages and malformed input.</li>
+        <li>Data ingestion from several external platforms (browser automation, document parsing), with large historical loads and automated data quality checks.</li>
       </ul>
 
       <p class="sub">LLM agents, chatbots &amp; RAG</p>

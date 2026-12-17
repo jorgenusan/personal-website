@@ -22,7 +22,7 @@
   <section>
     <h2>Perfil</h2>
     <p>
-      Ingeniero de IA llevando IA a producción desde 2021: primero visión por computador en tiempo real, ahora LLMs y agentes. Me ocupo de todo lo necesario para que funcione en producción: el modelo, el backend, la infraestructura y el producto. Entre mis trabajos recientes, un clasificador con LLM que reduce las llamadas a modelos a ~2% del tráfico, un agente por WhatsApp con herramientas y guardrails para una aseguradora de salud y sistemas RAG para varios clientes. Actualmente centrado en IA agéntica: agentes de IA y sistemas basados en LLMs que funcionen de forma fiable en producción.
+      Ingeniero de IA llevando IA a producción desde 2021: primero visión por computador en tiempo real, ahora LLMs y agentes. Me ocupo de todo lo necesario para que funcione en producción: el modelo, el backend, la infraestructura y el producto. Entre los proyectos recientes, una plataforma con un clasificador híbrido de IA que solo necesita un modelo para ~2% del tráfico, un agente por WhatsApp con herramientas y guardrails para una aseguradora de salud y sistemas RAG para varios clientes. Actualmente centrado en IA agéntica: agentes de IA y sistemas basados en LLMs que funcionen de forma fiable en producción.
     </p>
   </section>
 
@@ -42,14 +42,12 @@
       <p class="job-meta">Waizard | Sept 2024 - Actualidad</p>
       <p>Desarrollo e implementación de productos de IA y cloud para startups y empresas establecidas.</p>
 
-      <p class="sub">Plataforma de automatización de facturación legal: IA y backend (proyecto principal)</p>
+      <p class="sub">Plataforma B2B que automatiza procesos financieros: IA y backend (proyecto principal)</p>
       <ul>
-        <li>Ingeniero backend y de IA principal en una plataforma en producción que automatiza de extremo a extremo la facturación legal y la apelación de deducciones, para que grandes empresas dejen de perder millones de dólares en deducciones de facturas que no se apelaban, y que sustituye varias herramientas de distintos proveedores por una sola plataforma.</li>
-        <li>Reducción de las llamadas a modelos a ~2% del tráfico con el diseño del clasificador híbrido de IA de la plataforma sobre Azure OpenAI: primero reglas deterministas, después similitud por embeddings y por último clasificación con LLM con salidas estructuradas, niveles de confianza y justificación, manteniendo bajos el coste y la latencia.</li>
-        <li>Evaluación offline para comparar variantes de modelo y ajustar umbrales, y robustez del servicio ante caídas del proveedor y entradas malformadas.</li>
-        <li>Diseño y responsabilidad de pipelines de ingesta desde varias plataformas de <span class="nw">e-billing</span> de terceros (automatización de navegador, parsing de documentos), que alimentan en producción más de 100K facturas, ~400K deducciones y más de 3M de líneas de facturación.</li>
-        <li>Liderazgo de grandes onboardings de clientes (más de 70 cuentas en un solo onboarding) y cargas históricas de datos en producción, con suites automáticas de validación de calidad de datos.</li>
-        <li>Modelado de flujos de facturación complejos: facturas, deducciones, apelaciones y plazos.</li>
+        <li>Ingeniero backend y de IA en el equipo que desarrolla una plataforma que automatiza procesos financieros de grandes empresas (Python, FastAPI, Kafka, PostgreSQL, Kubernetes, Azure).</li>
+        <li>Clasificación con IA en tres pasos sobre Azure OpenAI: reglas deterministas, después similitud por embeddings y por último un LLM con salidas estructuradas, niveles de confianza y justificación. Solo ~2% del tráfico necesita llamar a un modelo, lo que mantiene bajos el coste y la latencia.</li>
+        <li>Evaluación offline para comparar variantes de modelo y ajustar umbrales, y un servicio robusto ante caídas del proveedor y entradas malformadas.</li>
+        <li>Ingesta de datos desde varias plataformas externas (automatización de navegador, parsing de documentos), con grandes cargas históricas y controles automáticos de calidad de datos.</li>
       </ul>
 
       <p class="sub">Agentes con LLMs, chatbots y RAG</p>
